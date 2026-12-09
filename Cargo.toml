@@ -1,0 +1,46 @@
+[package]
+name = "irust_shell"
+version = "0.2.0"
+edition = "2021"
+description = "iRustShell — Lightweight iOS-inspired Windows 11 shell replacement, file manager, spotlight search, task manager, and reversible debloater in pure Rust"
+
+[[bin]]
+name = "irust-control"
+path = "src/bin/control.rs"
+
+[[bin]]
+name = "irust-dock"
+path = "src/bin/dock.rs"
+
+[[bin]]
+name = "irust-files"
+path = "src/bin/files.rs"
+
+[[bin]]
+name = "irust-search"
+path = "src/bin/search.rs"
+
+[[bin]]
+name = "irust-taskmgr"
+path = "src/bin/taskmgr.rs"
+
+[dependencies]
+eframe = "0.29.1"
+egui = "0.29.1"
+chrono = "0.4"
+sysinfo = "0.32"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[target.'cfg(windows)'.dependencies]
+winreg = "0.52"
+windows-sys = { version = "0.59", features = [
+    "Win32_Foundation",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[profile.release]
+opt-level = "z"
+lto = "thin"
+codegen-units = 1
+strip = true

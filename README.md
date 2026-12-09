@@ -1,9 +1,3 @@
-
-# iRust
-Fast, lightweight iOS-inspired Windows 11 shell replacement in pure Rust: floating dock, multi-tab file manager, spotlight search, task manager, and 100% reversible debloater (no Copilot/bloat).
-
-
-[README.md](https://github.com/user-attachments/files/36075882/README.md)
 # iRustShell
 
 A fast, lightweight, iOS-inspired Windows 11 shell replacement and file-tool ecosystem written in pure Rust (`eframe` / `egui` + `windows-sys`)—with **zero Electron, zero `.NET`, zero WebView2 bloat, and 100% reversible Windows debloating**.
