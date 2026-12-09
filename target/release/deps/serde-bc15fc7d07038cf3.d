@@ -1,0 +1,14 @@
+D:\updated_iRustShell_Windows_Suite\target\release\deps\serde-bc15fc7d07038cf3.d: C:\Users\Aum\ Sampat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\lib.rs C:\Users\Aum\ Sampat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\integer128.rs C:\Users\Aum\ Sampat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\mod.rs C:\Users\Aum\ Sampat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\de.rs C:\Users\Aum\ Sampat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\ser.rs D:\updated_iRustShell_Windows_Suite\target\release\build\serde-5a6462783833a173\out/private.rs
+
+D:\updated_iRustShell_Windows_Suite\target\release\deps\libserde-bc15fc7d07038cf3.rlib: C:\Users\Aum\ Sampat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\lib.rs C:\Users\Aum\ Sampat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\integer128.rs C:\Users\Aum\ Sampat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\mod.rs C:\Users\Aum\ Sampat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\de.rs C:\Users\Aum\ Sampat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\ser.rs D:\updated_iRustShell_Windows_Suite\target\release\build\serde-5a6462783833a173\out/private.rs
+
+D:\updated_iRustShell_Windows_Suite\target\release\deps\libserde-bc15fc7d07038cf3.rmeta: C:\Users\Aum\ Sampat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\lib.rs C:\Users\Aum\ Sampat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\integer128.rs C:\Users\Aum\ Sampat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\mod.rs C:\Users\Aum\ Sampat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\de.rs C:\Users\Aum\ Sampat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\ser.rs D:\updated_iRustShell_Windows_Suite\target\release\build\serde-5a6462783833a173\out/private.rs
+
+C:\Users\Aum\ Sampat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\lib.rs:
+C:\Users\Aum\ Sampat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\integer128.rs:
+C:\Users\Aum\ Sampat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\mod.rs:
+C:\Users\Aum\ Sampat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\de.rs:
+C:\Users\Aum\ Sampat\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\ser.rs:
+D:\updated_iRustShell_Windows_Suite\target\release\build\serde-5a6462783833a173\out/private.rs:
+
+# env-dep:OUT_DIR=D:\\updated_iRustShell_Windows_Suite\\target\\release\\build\\serde-5a6462783833a173\\out

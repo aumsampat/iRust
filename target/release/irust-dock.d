@@ -1,0 +1,1 @@
+D:\updated_iRustShell_Windows_Suite\target\release\irust-dock.exe: D:\updated_iRustShell_Windows_Suite\src\bin\dock.rs D:\updated_iRustShell_Windows_Suite\src\lib.rs D:\updated_iRustShell_Windows_Suite\src\win_utils.rs

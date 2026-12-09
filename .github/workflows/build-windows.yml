@@ -1,0 +1,37 @@
+name: Build iRustShell Windows EXEs
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Build all 6 release binaries
+        run: cargo build --release
+
+      - name: Stage dist folder
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path dist | Out-Null
+          Copy-Item target/release/irust-control.exe dist/
+          Copy-Item target/release/irust-dock.exe dist/
+          Copy-Item target/release/irust-files.exe dist/
+          Copy-Item target/release/irust-search.exe dist/
+          Copy-Item target/release/irust-taskmgr.exe dist/
+          Copy-Item target/release/irust-buddy.exe dist/
+          Copy-Item revert_to_stock_windows.bat dist/
+
+      - name: Upload Windows EXE Suite
+        uses: actions/upload-artifact@v4
+        with:
+          name: iRustShell-Windows-x64
+          path: dist/
